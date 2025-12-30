@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Problem-1</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tailwind (Offline) -->
+    <script src="../tailwind-browser.js"></script>
+
+</head>
+
+<body>
+    <body class="bg-white min-h-screen flex items-center justify-center p-4">
+    
+        <!-- Card Container -->
+        <div class="bg-white w-full max-w-md rounded-lg shadow-2xl overflow-hidden">
+    
+            <!-- Header Section -->
+            <div class="bg-blue-500 h-48 flex items-center justify-center p-6 text-center">
+                <h1 class="text-white text-xl font-bold">
+                    CADT - Cambodia Academy of <br> Digital Technology
+                </h1>
+            </div>
+    
+            
+            <div class="flex border-b border-gray-200">
+
+                <button onclick="updateTab('about')" id="tab-about"
+                    class="flex-1 py-3 text-sm font-semibold transition-colors duration-200 bg-blue-500 text-white">
+                    📚 About Us
+                </button>
+    
+                
+                <button onclick="updateTab('programs')" id="tab-programs"
+                    class="flex-1 py-3 text-sm font-semibold transition-colors duration-200 bg-white text-gray-600 hover:bg-gray-100">
+                    🎓 Programs
+                </button>
+    
+                
+                <button onclick="updateTab('contact')" id="tab-contact"
+                    class="flex-1 py-3 text-sm font-semibold transition-colors duration-200 bg-white text-gray-600 hover:bg-gray-100">
+                    📞 Contact
+                </button>
+            </div>
+    
+
+            <div class="p-6 min-h-[160px]">
+                <p id="description-text" class="text-gray-800 text-sm leading-relaxed">
+                    
+                    📚 <strong>Cambodia Academy of Digital Technology</strong> - A leading tech education institution in
+                    Cambodia. We develop skilled IT professionals through innovative programs in Computer Science, Software
+                    Engineering, and Digital Innovation.
+                </p>
+            </div>
+    
+        </div>
+    
+        
+        <script>
+            
+            const contentData = {
+                about: `📚 <strong>Cambodia Academy of Digital Technology</strong> - A leading tech education institution in Cambodia. We develop skilled IT professionals through innovative programs in Computer Science, Software Engineering, and Digital Innovation.`,
+
+                programs: `🎓 <strong>Bachelor's:</strong> Computer Science, Software Engineering, IT Business <br><br> <strong>Master's:</strong> IT Management. <br> Hands-on learning with industry partnerships, research labs, and expert faculty.`,
+
+                contact: `📞 National Road 6A, Prek Leap, Phnom Penh <br> ☎ (+855) 23 993 274 <br> ✉ info@cadt.edu.kh <br> 🕒 Mon-Fri: 8AM-5PM, Sat: 8AM-12PM <br> 🌐 www.cadt.edu.kh`
+            };
+
+            
+            function updateTab(tabName) {
+                // A. Update the Paragraph Text
+                const descriptionElement = document.getElementById('description-text');
+                descriptionElement.innerHTML = contentData[tabName];
+
+
+                const tabs = ['about', 'programs', 'contact'];
+
+                tabs.forEach(t => {
+                    const btn = document.getElementById(`tab-${t}`);
+
+                    if (t === tabName) {
+                        
+                        btn.className = "flex-1 py-3 text-sm font-semibold transition-colors duration-200 bg-blue-500 text-white";
+                    } else {
+                        btn.className = "flex-1 py-3 text-sm font-semibold transition-colors duration-200 bg-white text-gray-600 hover:bg-gray-100";
+                    }
+                });
+            }
+        </script>
+    </body>
+    
+    </html>
+</body>

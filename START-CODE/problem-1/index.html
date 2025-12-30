@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Problem-1</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tailwind (Offline) -->
+    <script src="../tailwind-browser.js"></script>
+    <style>
+        body{
+            background-color: gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container{
+            background-color: white;
+            width: 50%;
+            height: 50vh;
+            padding: 20px;
+            display: grid;
+
+        }
+        .box{
+            width: 2rem;
+            height: 2rem;
+            background-color: aquamarine;
+            border-radius: 10px;
+        }
+        .box1{
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+            align-items: center;
+        }.text{
+            font-weight: bold;
+        }
+        .time{
+            font-size: 10px;
+            color: slategray;
+        }
+        #text1{
+            font-size: 12px;
+        }
+        .photo{
+            width: 100%;
+            background-color: gray;
+            height: 10rem;
+        } 
+        .box2{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box1">
+            <div class="box"> </div>
+            <div>
+                <div class="text"> john</div>
+                <div class="time"> 2 hours ago</div>
+            </div>
+        </div>
+        <div id="text1"> this is a sample Facebook post layout designed using flexbox and grid</div>
+        <div class="photo"></div>
+        <div class="box2">
+            <div>like</div>
+            <div> comment</div>
+            <div>share</div>
+        </div>
+    </div>
+</body>
+
+</html>
